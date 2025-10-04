@@ -1,0 +1,12 @@
+[package]
+name = "openapi-schema"
+version = "0.1.0"
+entrypoint = "lib.typ"
+authors = ["Mark Bundschuh <https://github.com/mbund>"]
+license = "MIT"
+description = "An OpenAPI schema documentation parser and generator"
+repository = "https://github.com/mbund/typst-openapi-schema"
+compiler = "0.13.1"
+categories = ["visualization", "components", "integration"]
+keywords = ["openapi", "schema", "documentation"]
+exclude = ["flake.nix", "flake.lock", "petstore.json", "example.typ", "example.pdf"]
